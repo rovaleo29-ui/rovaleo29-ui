@@ -1,13 +1,15 @@
-# Роман Леонтьев
+**English** · [Русский](https://github.com/rovaleo29-ui/rovaleo29-ui/blob/main/README.ru.md)
 
-**Android-разработчик.** Делаю и выпускаю мобильные приложения: от повседневных инструментов до казуальных игр. Для Android работаю с Kotlin и Android SDK, для веб-сервисов и API использую PHP и MySQL.
+# Roman Leontiev
 
-[Мои приложения в RuStore](https://www.rustore.ru/catalog/developer/bujofj)
+**Android developer.** I build and publish mobile apps, from everyday utilities to casual games. I use Kotlin and the Android SDK for mobile development, and PHP and MySQL for web services and APIs.
 
-## Избранные проекты
+[Browse my apps on RuStore](https://www.rustore.ru/catalog/developer/bujofj)
 
-| Проект | Что можно посмотреть |
+## Selected projects
+
+| Project | Overview |
 | --- | --- |
-| **Bubble Pop: Антистресс** | Офлайн-игра для Android. Пузыри и эффекты нарисованы через Canvas; лучший результат сохраняется на устройстве. [Код](https://github.com/rovaleo29-ui/Bubble-Pop) · [RuStore](https://www.rustore.ru/catalog/app/ru.bubblepop.antistress) |
-| **Учёт Расходов** | Приложение для повседневного учёта личных расходов. [RuStore](https://www.rustore.ru/catalog/app/ru.expensetracker.app) |
-| **Стрелки: Побег** | Мобильная головоломка, где нужно освобождать стрелки в правильном порядке. [RuStore](https://www.rustore.ru/catalog/app/ru.strelki.puzzle) |
+| **Bubble Pop** | An offline Android game with custom Canvas rendering, particle effects, and local high scores. [Source code](https://github.com/rovaleo29-ui/Bubble-Pop) · [RuStore](https://www.rustore.ru/catalog/app/ru.bubblepop.antistress) |
+| **Expense Tracker** | An Android app for tracking everyday spending. [RuStore](https://www.rustore.ru/catalog/app/ru.expensetracker.app) |
+| **Arrows: Escape** | A mobile puzzle game about clearing arrows in the right order. [RuStore](https://www.rustore.ru/catalog/app/ru.strelki.puzzle) |
